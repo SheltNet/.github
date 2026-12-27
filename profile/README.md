@@ -1,12 +1,7 @@
-## Hi there 👋
+# SheltNet
 
-<!--
+## License
 
-**Here are some ideas to get you started:**
+SheltNet repositories are source-available under the **SheltNet Personal Use License 1.0**. Personal, noncommercial self-hosting for yourself, your family, and friends you personally know is permitted. Commercial use, public hosting, and redistribution require separate written permission, subject to the platform rights described in the license.
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+See the `LICENSE` file in each repository for the full terms.
